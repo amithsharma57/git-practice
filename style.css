@@ -1,0 +1,141 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Background */
+body {
+    background-color: #101827;
+    color: white;
+    padding: 30px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #65e6a5;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aaaaaa;
+    font-size: 16px;
+}
+
+/* Dashboard Cards */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: #1c293b;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #aaaaaa;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #65e6a5;
+    font-size: 28px;
+}
+
+/* Transaction Section */
+.transaction,
+.history {
+    background-color: #1c293b;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.transaction h2,
+.history h2 {
+    margin-bottom: 20px;
+    color: #65e6a5;
+}
+
+/* Input Fields */
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2b3a50;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #aaaaaa;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #65e6a5;
+    color: #101827;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #40c985;
+}
+
+/* Transaction History */
+.history p {
+    color: #aaaaaa;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #777777;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
